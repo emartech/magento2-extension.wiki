@@ -3,7 +3,7 @@
 * Creating an External Event in Emarsys (please refer to [docs](https://help.emarsys.com/hc/en-us/articles/360010574114-External-events))
 
 ## Usage
-Magento's built-in event dispatcher is can be used to trigger a custom external event.
+Magento's built-in event dispatcher can be used to trigger a custom external event.
 ```php
 use Magento\Framework\Event\ManagerInterface;
 use Magento\Framework\Exception\LocalizedException;
