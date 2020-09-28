@@ -50,7 +50,7 @@ class MyClass
 
 `event_data`: This will be the payload of the triggered event in Emarsys. It must contain a `customerEmail` field to identify the contact for event triggering. `event_data` can be either an associative array or a JSON encoded string. (required)
 
-`store_id`: Defines on which Magento store view the event should be triggered on (you may have multiple stores/websites connected to Emarsys). The `store_id` parameter is optional, however it is strongly recommended to explicitly define it. If not given, Observer will determine the store from the Magento context.
+`store_id`: Defines on which Magento store view the event should be triggered on (you may have multiple stores/websites connected to Emarsys). The `store_id` parameter is optional, however it is strongly recommended to explicitly define it. If not defined, Observer will determine the store from the Magento context.
 
 ### Errors
 The observer throws `LocalizedException` if the event wasn't dispatched correctly.
