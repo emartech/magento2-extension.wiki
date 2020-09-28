@@ -24,7 +24,8 @@ class MyClass
         $id = 123456;
         $data = [
             'customerEmail' => 'customer@email.com',
-            'someField'     => 'someValue'
+            'someField'     => 'someValue',
+            // ...
         ];
         $storeId = 2;
 
