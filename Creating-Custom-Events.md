@@ -1,6 +1,6 @@
 ## Requirements
 * Extension version v.1.14.0 or later
-* Creating an External Event in Emarsys (please refer to ![docs](https://help.emarsys.com/hc/en-us/articles/360010574114-External-events))
+* Creating an External Event in Emarsys (please refer to [docs](https://help.emarsys.com/hc/en-us/articles/360010574114-External-events))
 
 ## Usage
 Magento's built-in event dispatcher can be used to trigger a custom external event.
